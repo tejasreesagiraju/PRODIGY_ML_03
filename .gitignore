@@ -1,0 +1,11 @@
+# Dataset (kept local, not pushed)
+archive/
+
+# Training artifacts
+checkpoints/
+checkpoints_smoke/
+
+# Python cache/virtual env
+.venv/
+__pycache__/
+*.pyc
